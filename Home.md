@@ -1,12 +1,3 @@
-Welcome to the Metaboverse wiki!
+# Welcome to the Metaboverse wiki!
 
-## To do:
-- Wrap up test cases by this weekend
-- Packaging and beta release
-- Submit to bioRxiv on Monday
-
-- beta testing feedback
-
-- Continue to clean up some visualization aspects (e.g., options for display in perturbation networks)
-- Interactive motif searcher
-- Flux integration
+If you are looking for the Metaboverse documentation, please check here: [https://metaboverse.readthedocs.io/](https://metaboverse.readthedocs.io/en/latest)
